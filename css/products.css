@@ -1,0 +1,1 @@
+.shop-layout{background:var(--white)}.catalog-grid .product-card{align-self:start}.catalog-grid .product-image{height:285px}.filter-row{scrollbar-width:thin;scrollbar-color:var(--lime) transparent}@media(max-width:760px){.catalog-grid .product-image{height:205px}}@media(max-width:380px){.catalog-grid .product-image{height:170px}}
